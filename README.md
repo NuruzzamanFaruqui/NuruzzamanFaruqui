@@ -7,14 +7,14 @@
 **PhD Researcher in Data Science and Artificial Intelligence (DSAI) at Monash University, Australia**
 Assistant Professor (on study leave), Daffodil International University (DIU), Bangladesh
 
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-1%2C519%20citations-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?view_op=search_authors&mauthors=Nuruzzaman+Faruqui)
-[![h-index](https://img.shields.io/badge/h--index-22-0A66C2?style=for-the-badge)](https://scholar.google.com/citations?view_op=search_authors&mauthors=Nuruzzaman+Faruqui)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-1%2C585%20citations-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=qUwrfBsAAAAJ&hl=en)
+[![h-index](https://img.shields.io/badge/h--index-22-0A66C2?style=for-the-badge)](https://scholar.google.com/citations?user=qUwrfBsAAAAJ&hl=en)
 [![Publications](https://img.shields.io/badge/Publications-53-6f42c1?style=for-the-badge)](#-research)
 [![Books](https://img.shields.io/badge/Books-6-F59E0B?style=for-the-badge)](#-books)
 
 [![Website](https://img.shields.io/badge/Website-nuruzzamanfaruqui.com-111111?style=flat-square&logo=wordpress&logoColor=white)](https://nuruzzamanfaruqui.com)
 [![YouTube](https://img.shields.io/badge/YouTube-16K-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@NuruzzamanFaruquis)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-19K-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/search/results/all/?keywords=Nuruzzaman%20Faruqui)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-19K-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nuruzzaman-faruqui/)
 [![TikTok](https://img.shields.io/badge/TikTok-42K-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@zamanfaruqui)
 [![Facebook](https://img.shields.io/badge/Facebook-87K-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/search/top?q=Nuruzzaman%20Faruqui)
 [![Email](https://img.shields.io/badge/Email-zaman.faruqui%40monash.edu-006DAE?style=flat-square&logo=maildotru&logoColor=white)](mailto:zaman.faruqui@monash.edu)
@@ -70,7 +70,7 @@ I believe research is only half the job. The other half is teaching it so clearl
 
 **Research Impact**
 - 📄 **53 publications**, including **20 Q1 journal articles**
-- 📈 **1,519 citations**, **h-index 22**, **i10-index 35**
+- 📈 **1,585 citations**, **h-index 22**, **i10-index 36**
 - 📰 Published in *IEEE Access*, *Computers in Biology and Medicine*, *Heliyon*, *Electronics*, *Applied Sciences* and more
 - 🧾 Peer-reviewed work spanning deep learning, medical AI, IoT security and cloud computing
 
@@ -86,7 +86,7 @@ I believe research is only half the job. The other half is teaching it so clearl
 - **Confimizer:** Optimizing Cloud Resources by Confidentiality-Cost Trade-off Using a BiLSTM Network. *IEEE Access*, 2023
 - **Automatic Missing-Child Recovery System Using Eigenfaces.** 🏆 *Best Paper Award*, IJCCI
 
-👉 Full list on [Google Scholar](https://scholar.google.com/citations?view_op=search_authors&mauthors=Nuruzzaman+Faruqui)
+👉 Full list on [Google Scholar](https://scholar.google.com/citations?user=qUwrfBsAAAAJ&hl=en)
 
 ---
 
