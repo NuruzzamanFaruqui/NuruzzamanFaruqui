@@ -4,7 +4,7 @@
 
 ### AI Researcher · Educator · Author · Builder
 
-**PhD Researcher in Data Science and Artificial Intelligence (DSAI) at Monash University, Australia**
+**PhD Researcher in Data Science and Artificial Intelligence (DSAI) at Monash University, Australia**<br>
 Assistant Professor (on study leave), Daffodil International University (DIU), Bangladesh
 
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-1%2C585%20citations-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=qUwrfBsAAAAJ&hl=en)
@@ -16,7 +16,7 @@ Assistant Professor (on study leave), Daffodil International University (DIU), B
 [![YouTube](https://img.shields.io/badge/YouTube-16K-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@NuruzzamanFaruquis)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-19K-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nuruzzaman-faruqui/)
 [![TikTok](https://img.shields.io/badge/TikTok-42K-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@zamanfaruqui)
-[![Facebook](https://img.shields.io/badge/Facebook-87K-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/search/top?q=Nuruzzaman%20Faruqui)
+[![Facebook](https://img.shields.io/badge/Facebook-87K-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/NZamanFaruqui)
 [![Email](https://img.shields.io/badge/Email-zaman.faruqui%40monash.edu-006DAE?style=flat-square&logo=maildotru&logoColor=white)](mailto:zaman.faruqui@monash.edu)
 
 </div>
